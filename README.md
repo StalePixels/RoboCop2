@@ -1,6 +1,6 @@
 # RoboCop 2
 
-An enhancer for the Spectrum game RoboCop 2 (Ocean, 1990), for the ZX Spectrum Next. It is a new engine that plays the levels, texts, tunes and sounds of your own copy of the game, with new colours.
+An enhancer for the Spectrum game RoboCop 2 (Ocean, 1990), for the ZX Spectrum Next. It is a new engine that plays the levels, texts, tunes and sounds of your own copy of the game, with new colours. It is made with [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 What is new:
 
@@ -9,6 +9,18 @@ What is new:
 - the music keeps all three voices while an effect plays
 
 The game itself is the same: the same stages, rules, speed and scores.
+
+<img src="docs/screenshots/scene.png" width="256" height="192" alt="RoboCop and a police officer beside a patrol car, above the panel with the time and the score"> <img src="docs/screenshots/river-rouge.png" width="256" height="192" alt="RoboCop between two gunmen in the River Rouge sludge plant"> <img src="docs/screenshots/civic-centrum.png" width="256" height="192" alt="RoboCop and two gunmen in the Civic Centrum">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [RoboCop 2 Enhancer](https://spun.nextbestnetwork.com/catalogue/1jc0dx). On a Next with SPUN:
+
+```
+.spun get 1jc0dx
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/1jc0dx/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/robocop_2](https://www.stalepixels.com/dev/spooge/robocop_2/).
 
 ## What you need
 

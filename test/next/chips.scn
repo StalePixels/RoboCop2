@@ -1,0 +1,10 @@
+# What goes to the sound chips: chips.lua. play.py starts it with RC2_SCN=chips.scn.
+put $RC2_NEX /rc2/RC2.nex
+put $RC2_DISK /rc2/A.DSK
+autostart .cd "/rc2"
+autostart MOVE "A.DSK" TO "Robocop 2.dsk"
+autostart .nexload RC2.nex
+no-network
+mame -nothrottle
+seconds 62
+timeout 55

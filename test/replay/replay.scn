@@ -1,0 +1,10 @@
+# A stage with random keys. replay.py starts it.
+put $RC2_NEX /rc2/RC2.nex
+put $RC2_DISK /rc2/A.DSK
+autostart .cd "/rc2"
+autostart MOVE "A.DSK" TO "Robocop 2.dsk"
+autostart .nexload RC2.nex
+no-network
+mame -nothrottle
+seconds 75
+timeout 55

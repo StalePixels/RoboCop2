@@ -1,0 +1,10 @@
+# The program checks the size and the CRC32 of the file, so the loading screen on Layer 2 shows
+# that the download is right. boot.py --download starts it and compares.
+put $RC2_NEX /rc2/RC2.nex
+autostart .cd "/rc2"
+autostart .nexload RC2.nex
+live cdn.nextbestnetwork.com
+layer2 100 menu
+snap 30 60 100
+seconds 110
+timeout 150

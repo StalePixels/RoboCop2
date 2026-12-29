@@ -1,0 +1,9 @@
+# Without the original and without WiFi the start-up says what is wrong. missing.lua reads the screen.
+put $RC2_NEX /rc2/RC2.nex
+autostart .cd "/rc2"
+autostart .nexload RC2.nex
+no-network
+mame -nothrottle -rs232_esp ""
+snap 25 40
+seconds 41
+timeout 55

@@ -1,0 +1,15 @@
+# Play of stage 0. play.py starts it and reads the state by the names in the link map.
+put $RC2_NEX /rc2/RC2.nex
+put $RC2_DISK /rc2/A.DSK
+autostart .cd "/rc2"
+autostart MOVE "A.DSK" TO "Robocop 2.dsk"
+autostart .nexload RC2.nex
+no-network
+mame -nothrottle
+keytiming 1.2 0.2
+key 38 ppp
+key 44 q
+key 46 m
+snap 36 40 42 45 47
+seconds 48
+timeout 55

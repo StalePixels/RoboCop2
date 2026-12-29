@@ -1,0 +1,10 @@
+paint.c
+text.c
+panel.c
+keys.c
+menu.c
+message.c
+puzzle_view.c
+range_view.c
+../games/puzzle.c
+../games/range.c
